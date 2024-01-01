@@ -1,0 +1,2 @@
+to draw, first calculate nodes position, update it internally, then draw the union between the nodes.
+once finished that, draw the nodes

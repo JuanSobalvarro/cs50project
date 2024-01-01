@@ -1,0 +1,3 @@
+- Interfaz grafica, menus, zonas de simulacion, opciones, configuraciones, etc.
+- Calculos matematicos, resoluciones numericas.
+- Objeto pendulo a utilizar
